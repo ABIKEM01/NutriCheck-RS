@@ -8,7 +8,7 @@ To run it, install Rust, open a terminal in the project folder, and run `cargo r
 
 My purpose for writing this software was to learn Rust's ownership and borrowing rules, its structs and `impl` blocks, and its approach to error handling with `Result` and `Option`, on a problem I already understood well.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/LVXD0P6yUAw)
 
 # Development Environment
 
